@@ -113,6 +113,7 @@ nav:
       - PlaneSegNet: 其它/PlaneSegNet.md
   - 储备规划: roadmap.md
 site_name: 海星笔记
+site_url: https://learn.hxaxd.cn/
 theme:
   name: material
   palette:
